@@ -1,141 +1,140 @@
-nav{
-    display: flex;
-     justify-content: space-between;
-     padding:10px;
-     
-} 
-
-.nav a{
-    color: rgb(185, 181, 181);
+body{
+    background-color: rgb(65, 63, 63);
+}
+#nav a{
+    color:white;
     text-decoration: none;
+    font-size: 20px;
     
 }
-nav a:hover{
-    color:rgb(240, 174, 51)
+#nav{
+     display:flex;
+    gap:30px;
+    margin:20px;
 }
-
-nav h3{
-    color:rgb(236, 190, 105);
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-   
-}
-
-.nav{
-    display: flex;
-   gap: 40px;
-    padding:20px; 
-
-}
-
-nav button{
-    border:1px solid orange;
-    background-color: rgb(41, 39, 39);
-    color:rgb(236, 190, 105);
-    padding:10px;
-    height: 40px;
-}
-
-#About{
-    color:rgb(208, 203, 203);
-    /* font-style: italic; */
-    font-size: 30px;
-
-}
-#About p{
-    font-size:20px ;
-}
-#About strong{
-    color:white;
-    font-size: 50px;
-}
-#About i{
-    color:rgb(236, 190, 105);
-}
-.button button{
-    padding:10px;
-    background-color: black; 
-     color:rgb(111, 107, 107); 
-    border-radius: 10px;
-    font-size: 20px;
-   
-}
-.button{
+.head{
+    color:pink;
     display:flex;
-    gap:20px;
+    gap:30px;
+    justify-content: space-between;
+
+}
+
+.head button{
+    margin:20px;
+    height:30px;
+    background-color: orange;
+    color:black;
+    border-color: orange;
+
+
+}
+#About{
+    color:orange;
+    display: flex;
+    gap:30px;
+}
+.about p{
+    margin-top: 30px;
+    color:white;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.name{
+    width:300px;
+     text-align: center; 
+     font-size: 20px;
+    
+}
+.name p{
+    color:orange;
+    font-size: 30px;
+    line-height: 0.5;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.about{
+    
+    width:800px;
+    font-size: 20px;
+}
+#About button{
+    padding:10px;
+    /* border-color: orange; */
+    background-color:  olive;
+    color: white;
+    margin-left:60px;
+    font-size: 20px;
+    border-radius: 20px;
 }
 #About a{
     text-decoration: none;
+    color:white;
 }
-
-
-#Skills{
-    color:rgb(208, 203, 203);
-    display:flex;
-    gap:30px;
-    
-   
-}   
-#Skills div{
-    border:1px solid black;
-    width:100px;
-    height: 10px;
-    padding:10px;
-    text-align: center;
-    margin-top: 10px;
-    border-radius: 10px;
-    
-    
-   
+#About img{
+    border-radius: 250px;
+}
+p{
+    color:white;
+    font-size: 30px;
+    font-style: oblique;
 }
 #Projects{
-    display:flex;
-    gap:10px;
-    margin:10px;
-}
-#Projects div{
-    width:400px;
+    color:white;
+    display: flex;
+    gap:40px;
+    font-size: 20px;
 
-    border:0px solid black;
-    border-radius: 10px;
-    padding:10px;
-    color:rgb(217, 212, 212);
 }
-
+#Projects p{
+    font-size: 20px;
+}
 #Projects button{
-    background-color: rgb(87, 83, 83);
-    
-    padding:10px;
+    background-color: olive;
+    padding:5px;
+    border-radius:10px;
+    color: white;
 }
 #Projects a{
     text-decoration: none;
     color:white;
 }
-#Contact{
+#Projects img{
+    height:350px;
+    width:375px;
+    border-radius: 10px;;
+}
+#Skills{
+    display: flex;
+    gap:50px;
+    justify-content: center;
+}
+#Skills div{
+    border:1px solid orange;
     color:white;
-    align-items: center;
-}
-#Contact strong{
-    font-size: 40px;
-    color:rgb(229, 166, 49);
-}
-#Contact div{
-    border:1px solid black;
+    padding: 5px;
     border-radius: 10px;
-    padding:20px;
-    
-    text-align: center;
-}
-#Contact p{
-    color:white;
     font-size: 20px;
-    
+    text-align: center;
+    width:100px;
 }
-#Contact button{
-    background-color: rgb(87, 83, 83);
-    
-    padding:10px;
+#Contact{
+    margin-top: 50px;
+    color:white;
+    text-align: center;
+    font-size: 20px;
+    border-top: 1px solid black;
 }
 #Contact a{
-    color:white;
     text-decoration: none;
+    color:white;
+}
+#Contact button{
+    background-color: olive;
+    padding: 10px;
+    
+}
+#Contact strong{
+    line-height: 70px;
+    font-size: 30px;
+    color:orange;
 }
